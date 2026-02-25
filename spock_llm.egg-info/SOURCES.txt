@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+spock/__init__.py
+spock/controller.py
+spock/parser.py
+spock/prompts.py
+spock_llm.egg-info/PKG-INFO
+spock_llm.egg-info/SOURCES.txt
+spock_llm.egg-info/dependency_links.txt
+spock_llm.egg-info/requires.txt
+spock_llm.egg-info/top_level.txt
+tests/test_controller.py
+tests/test_parser.py
