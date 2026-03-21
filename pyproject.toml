@@ -1,0 +1,27 @@
+[project]
+name = "spock"
+version = "0.1.0"
+description = "Structured Parsing & Output Control Kernel - Pydantic-driven output controller for reasoning models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Ironclad OSS", email = "oss@example.com"}
+]
+keywords = ["llm", "pydantic", "structured-output", "prompt-engineering", "reasoning-models"]
+dependencies = [
+    "pydantic>=2.0.0",
+    "litellm>=1.0.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=24.0.0",
+    "ruff>=0.3.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
